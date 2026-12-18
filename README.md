@@ -74,6 +74,7 @@ para análise comparativa dos custos das peças.
 **Foco:** Confiabilidade das informações, integridade
 dos dados e validação dos fluxos de cotação.
 
+📂 https://github.com/Fe-Narciso/qa-rfq-system-testing
 ---
 
 ### 📊 Análise de Dados
